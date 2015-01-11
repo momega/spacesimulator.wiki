@@ -2,6 +2,10 @@
 
 Welcome to the spacesimulator wiki!
 
+## User Documentation
+
+[User Documentation](User Documentation)
+
 ## Important sources
 
 The application is build based well known sources such as Newton Gravitation Law or Kepler Problem. I have googled many pages during the build of the application, but here is list of the most helpful sources.
